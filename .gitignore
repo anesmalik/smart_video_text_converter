@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.env
+audio/
+transcribe/
+summaries/
+.DS_Store
+*.mp3
+*.wav
+.gradio/
